@@ -1,8 +1,7 @@
 
-# Traitement d'images avec OpenCV
+# Projet: Traitement d'images
 
 **Auteur :** Alain David Berimana
-**Cours :** Informatique graphique et vision – Licence 3, Université Lumière Lyon 2
 **Fichier :** `Traitement_image.ipynb`
 
 ---
