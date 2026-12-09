@@ -9,7 +9,9 @@
 
 ## 1. Objectif du mini-projet
 
-Ce notebook met en pratique les bases du traitement d'images en Python avec **OpenCV** et **NumPy** :
+**La photographie a toujours fait partie de mes passions. Savoir et comprendre la science et la technologie qui se cachent derrière les fonctionnalités des logiciels de traitement d'image est l'une des points clés de ma passion pour la photographie!**
+
+Ce notebook met en pratique les bases du traitement d'images en Python avec **OpenCV** , **pyplot** de **matplotlib** et **NumPy** :
 
 1. **Créer** des images à partir de rien (noire, blanche, verte).
 2. **Manipuler** une image : la lire, la redimensionner, la retourner, la convertir en niveaux de gris, étudier ses histogrammes.
